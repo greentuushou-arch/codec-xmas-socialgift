@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>クリスマス当日でも、まだ贈れる｜コードシー ソーシャルギフト</title>
+<meta name="description" content="住所を知らなくても、LINEやメールでいますぐ贈れる楽天ソーシャルギフト。クリスマス当日の夜でも、カタログギフト・ご褒美スイーツ・グルメを今日のうちに。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PCの両脇 -->
+<aside class="rail rail--l">
+  <a class="rail__logo" href="https://www.rakuten.co.jp/patie/"><img src="images/logo_01.svg" alt="コードシー by ソムリエアットギフト" width="1000" height="90"></a>
+  <p class="rail__t">クリスマス当日でも<br>まだ贈れる</p>
+  <nav class="rail__nav">
+    <a href="#why">当日でも間に合うわけ</a>
+    <a href="#catalog" data-sec="catalog">選べるカタログ</a>
+    <a href="#sweets" data-sec="sweets">ご褒美スイーツ</a>
+    <a href="#gourmet" data-sec="gourmet">ちょっといいグルメ</a>
+    <a href="#how">贈り方</a>
+  </nav>
+</aside>
+<aside class="rail rail--r">
+  <p class="rail__state" data-state></p>
+  <div class="rail__box">
+    <p class="rail__lt">ソーシャルギフト初めてのかた</p>
+    <p class="rail__pt"><b class="en">500</b>ポイント</p>
+    <a class="btn btn--red" href="https://event.rakuten.co.jp/gift/socialgift/debut/">エントリーはこちら</a>
+  </div>
+  <div class="rail__box">
+    <p class="rail__lt">LINEお友だち登録で使えるクーポン</p>
+    <a class="btn btn--line" href="https://link.rakuten.co.jp/0/112/083/">お友だち追加する</a>
+  </div>
+</aside>
+
+<main class="page">
+  <div class="topbar">
+    <a class="topbar__logo" href="https://www.rakuten.co.jp/patie/"><img src="images/logo_01.svg" alt="コードシー by ソムリエアットギフト" width="1000" height="90"></a>
+    <a class="topbar__link" href="https://www.rakuten.co.jp/patie/">ショップトップへ</a>
+  </div>
+
+  <!-- FV -->
+  <header class="fv">
+    <div class="fv__snow" aria-hidden="true"></div>
+    <p class="fv__state" data-state></p>
+    <h1 class="fv__h">
+      <span class="fv__h1">クリスマス当日でも、</span>
+      <span class="fv__h2">まだ贈れる。</span>
+    </h1>
+    <p class="fv__lead">住所を知らなくても、LINEでいますぐ。</p>
+
+    <div class="fv__phone">
+      <div class="phone" aria-hidden="true">
+        <div class="phone__head"><span id="chatName">ゆいへ</span><time class="en" id="chatTime">12/25 21:40</time></div>
+        <div class="phone__chat" id="chat"></div>
+      </div>
+      <p class="fv__note">※送信画面はイメージです</p>
+    </div>
+
+    <p class="fv__sg">楽天ソーシャルギフト</p>
+  </header>
+
+  <!-- 当日でも間に合うわけ -->
+  <section class="sec why" id="why">
+    <p class="pre">当日でも間に合うわけ</p>
+    <h2><span class="nw">届くのは、あとから。</span><span class="nw">贈るのは、今日。</span></h2>
+    <p class="sec__lead">ソーシャルギフトなら、注文したその場でギフトを送れます。住所は、受け取った人があとから入力します。</p>
+    <ol class="flow">
+      <li class="flow__item is-today">
+        <p class="flow__when">クリスマスの夜</p>
+        <p class="flow__what">ギフトを選んで注文</p>
+      </li>
+      <li class="flow__item is-today">
+        <p class="flow__when">そのまま</p>
+        <p class="flow__what">LINEやメールで<span class="nw">リンクを送る</span></p>
+      </li>
+      <li class="flow__item">
+        <p class="flow__when">受け取った人が</p>
+        <p class="flow__what">好きな日に<span class="nw">住所を入力</span></p>
+      </li>
+      <li class="flow__item">
+        <p class="flow__when">あとから</p>
+        <p class="flow__what">おうちに届く</p>
+      </li>
+    </ol>
+    <p class="why__today"><i></i>赤い線が、クリスマス当日にできること</p>
+  </section>
+
+  <!-- メニュー -->
+  <nav class="menu" aria-label="ギフトの種類">
+    <a href="#catalog" data-sec="catalog">カタログ</a>
+    <a href="#sweets" data-sec="sweets">スイーツ</a>
+    <a href="#gourmet" data-sec="gourmet">グルメ</a>
+  </nav>
+
+  <section class="sec gifts" id="catalog">
+    <p class="pre">好みがわからない人にも</p>
+    <h2>選べるカタログ</h2>
+    <p class="sec__lead">何を贈るか迷う時間は、もうない日だから。好きなものを、相手に選んでもらえます。</p>
+    <div class="gifts__grid" id="gridCatalog"></div>
+  </section>
+
+  <section class="sec gifts" id="sweets">
+    <p class="pre">今年もおつかれさまの気持ちに</p>
+    <h2>ご褒美スイーツ</h2>
+    <p class="sec__lead">ケーキのあとにも、年末年始のおやつにも。日持ちするお菓子を選びました。</p>
+    <div class="gifts__grid" id="gridSweets"></div>
+  </section>
+
+  <section class="sec gifts" id="gourmet">
+    <p class="pre">離れて暮らす家族に</p>
+    <h2>ちょっといいグルメ</h2>
+    <p class="sec__lead">お正月にあると、うれしいもの。帝国ホテルのカレーやスープも、住所を聞かずに贈れます。</p>
+    <div class="gifts__grid" id="gridGourmet"></div>
+  </section>
+
+  <!-- 500ポイント -->
+  <section class="sec point" id="point">
+    <p class="pre"><span class="nw">楽天ソーシャルギフト</span> <span class="nw">デビューキャンペーン</span></p>
+    <h2><span class="nw">ソーシャルギフト</span><span class="nw">初めてのかた</span></h2>
+    <p class="point__big"><b class="en">500</b><span>ポイント<br>もらえる!</span></p>
+    <p class="point__lead">ポイントは、贈ったあなたに付与されます</p>
+    <dl class="cond">
+      <div><dt>ソーシャルギフトがはじめて</dt><dd>楽天市場で購入したことがない方</dd></div>
+      <div><dt>お買い物の前にエントリー</dt><dd>エントリー前の購入は対象外です</dd></div>
+      <div><dt>1注文1,000円（税込）以上</dt><dd>クーポン利用後・送料別の金額です</dd></div>
+      <div><dt>相手がギフトを受け取る</dt><dd>受け取りが完了した注文が対象です</dd></div>
+    </dl>
+    <p class="point__date">2027年1月6日（水）9:59まで</p>
+    <a class="btn btn--red" href="https://event.rakuten.co.jp/gift/socialgift/debut/">楽天のページでエントリー</a>
+  </section>
+
+  <!-- 贈り方 -->
+  <section class="sec how" id="how">
+    <p class="pre">贈り方</p>
+    <h2>3分あれば、贈れます</h2>
+    <ol class="steps">
+      <li><b>「ソーシャルギフトで贈る」にチェック</b><p>商品ページでチェックして、買い物かごへ。</p></li>
+      <li><b>注文してリンクをコピー</b><p>注文を確定したら「ギフト受け取り用リンクをコピー」を押します。</p></li>
+      <li><b>ひとことを添えて送る</b><p>LINEやメールでリンクを送ると、相手の受け取り後にギフトが発送されます。</p></li>
+    </ol>
+    <a class="text-link" href="https://event.rakuten.co.jp/gift/socialgift/guide/">くわしい使い方を楽天のページで見る</a>
+  </section>
+
+  <!-- 締め -->
+  <section class="close">
+    <div class="fv__snow" aria-hidden="true"></div>
+    <p class="close__pre en">Merry Christmas</p>
+    <h2>メリークリスマスは、<span class="nw">今日のうちに。</span></h2>
+    <p class="close__state" data-state></p>
+    <a class="btn btn--white" href="#catalog">ギフトを選ぶ</a>
+  </section>
+
+  <!-- 注意事項 -->
+  <section class="notes">
+    <h2>ご注意ください</h2>
+    <ul>
+      <li>ソーシャルギフトは、注文後すぐにギフト受け取り用のリンクを送れるサービスです。商品は、受け取る方が住所を入力したあとに発送されるため、クリスマス当日にお届けするものではありません。</li>
+      <li>受け取り期限までに手続きがない場合、注文は自動でキャンセルされ、返金手続きとなります。期限の延長はできません。</li>
+      <li>年末年始は配送・発送業務のお休みにより、お届けまでに日数がかかる場合があります。各商品ページの発送目安をご確認ください。</li>
+      <li>ピエール・エルメ・パリのマカロンなどメーカー直送の商品は、のし・包装紙・メッセージカードに対応していません。</li>
+      <li>楽天のサイトやメールでは受け取る方の名前・住所は贈り主に開示されませんが、ショップからのメールや配送伝票で開示される場合があります。</li>
+      <li>500ポイントは楽天市場が実施する「楽天ソーシャルギフトデビューで500ポイントプレゼント！」の特典です。対象期間は2026年12月1日(火)10:00〜2027年1月6日(水)9:59、1注文1,000円（税込・送料別・クーポン適用後）以上、受け取り手続きが完了した注文が対象です。最新の条件は<a href="https://event.rakuten.co.jp/gift/socialgift/debut/">楽天のキャンペーンページ</a>をご確認ください。</li>
+      <li>掲載の価格は2026年12月17日時点のものです。「〜」はコースや個数により価格が変わる商品です。</li>
+    </ul>
+  </section>
+
+  <footer class="foot">
+    <a href="https://www.rakuten.co.jp/patie/"><img src="images/logo_01.svg" alt="コードシー by ソムリエアットギフト" width="1000" height="90"></a>
+  </footer>
+</main>
+
+<a class="float-cta" id="floatCta" href="#catalog">今日のうちに贈れるギフトを見る</a>
+
+<script src="main.js"></script>
+</body>
+</html>
