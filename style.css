@@ -31,7 +31,7 @@ ol,ul{list-style:none}
 .topbar__link{font-size:14px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5)}
 
 /* ---------- FV ---------- */
-.fv{position:relative;padding:200px 20px 44px;background:#d9363c;color:#fff;text-align:center;overflow:hidden}
+.fv{position:relative;padding:150px 20px 44px;background:#d9363c;color:#fff;text-align:center;overflow:hidden}
 .fv__deco{position:absolute;top:0;left:50%;width:900px;margin-left:-450px;pointer-events:none}
 .fv__deco img{width:100%;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
 .fv__en{font-size:20px;font-weight:500;letter-spacing:.24em;color:#ffe9b8}
@@ -193,7 +193,7 @@ ol,ul{list-style:none}
 /* ---------- スマホ ---------- */
 @media (max-width:480px){
   .menu a{font-size:15px;padding:14px 0}
-  .fv{padding-top:150px}
+  .fv{padding-top:112px}
   .fv__deco{width:700px;margin-left:-350px}
   .fv__h1{font-size:25px}
   .fv__h2{font-size:46px}
@@ -207,3 +207,15 @@ ol,ul{list-style:none}
   .close h2{font-size:25px}
 }
 @media (prefers-reduced-motion:reduce){.flake{display:none}.msg,.msg-gift{animation:none}}
+
+/* ---------- 青版(index-blue.html) Merry Christmasの写真を見せる ---------- */
+.blue .fv{padding:0 20px 44px;background:#12293a}
+.blue .fv__deco{position:relative;top:auto;left:auto;width:auto;margin:0 -20px -70px}
+.blue .fv__deco img{-webkit-mask-image:linear-gradient(#000 62%,transparent 96%);mask-image:linear-gradient(#000 62%,transparent 96%)}
+.blue .fv__state{margin-top:0}
+.blue .fv__h2::after{background:#f2dca8}
+.blue .phone{border-color:#0a1822}
+@media (max-width:480px){
+  .blue .fv{padding-top:0}
+  .blue .fv__deco{width:auto;margin:0 -20px -50px}
+}
