@@ -81,7 +81,7 @@ ol,ul{list-style:none}
 /* ---------- 当日でも間に合うわけ ---------- */
 .why{background:var(--paper)}
 .why h2{font-size:28px}
-.flow{position:relative;margin-top:30px;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.flow{position:relative;margin-top:30px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
 .flow__item{position:relative;padding:16px 6px 14px;border-top:3px solid var(--line)}
 .flow__item.is-today{border-top-color:var(--red)}
 .flow__item::before{content:"";position:absolute;top:-8px;left:50%;width:13px;height:13px;margin-left:-6.5px;border-radius:50%;background:var(--line)}
@@ -93,12 +93,14 @@ ol,ul{list-style:none}
 .why__today i{width:28px;height:3px;background:var(--red)}
 
 /* ---------- メニュー ---------- */
-.menu{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(3,1fr);background:var(--green-d)}
+.menu{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--green-d)}
 .menu a{padding:14px 4px;color:#fff;text-decoration:none;font-size:16px;font-weight:500;text-align:center;border-bottom:3px solid transparent;white-space:nowrap}
 .menu a.is-on{border-bottom-color:var(--gold);color:var(--gold)}
 
 /* ---------- 商品 ---------- */
 .gifts+.gifts{border-top:1px solid var(--line)}
+.popular{background:var(--paper)}
+.punct{font-feature-settings:"halt"}
 .gifts__grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 14px;margin-top:28px}
 .gift{display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}
 .gift--big{grid-column:1/-1}
@@ -190,6 +192,7 @@ ol,ul{list-style:none}
 
 /* ---------- スマホ ---------- */
 @media (max-width:480px){
+  .menu a{font-size:15px;padding:14px 0}
   .fv{padding-top:150px}
   .fv__deco{width:700px;margin-left:-350px}
   .fv__h1{font-size:25px}
