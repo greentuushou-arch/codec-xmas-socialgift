@@ -31,9 +31,11 @@ ol,ul{list-style:none}
 .topbar__link{font-size:14px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5)}
 
 /* ---------- FV ---------- */
-.fv{position:relative;padding:34px 20px 40px;background:var(--green);color:#fff;text-align:center;overflow:hidden}
-.fv__snow{position:absolute;inset:0;pointer-events:none;overflow:hidden;
-  background:radial-gradient(ellipse 70% 38% at 50% 0,rgba(216,180,106,.16),transparent 70%)}
+.fv{position:relative;padding:200px 20px 44px;background:#d9363c;color:#fff;text-align:center;overflow:hidden}
+.fv__deco{position:absolute;top:0;left:50%;width:900px;margin-left:-450px;pointer-events:none}
+.fv__deco img{width:100%;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.fv__en{font-size:20px;font-weight:500;letter-spacing:.24em;color:#ffe9b8}
+.fv__snow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 .flake{position:absolute;top:-12px;display:block;width:var(--s);height:var(--s);opacity:var(--o);animation:fall linear infinite}
 .flake b{display:block;width:100%;height:100%;border-radius:50%;
   background:radial-gradient(circle,#fff 0 35%,rgba(255,255,255,.35) 60%,transparent 72%);animation:sway ease-in-out infinite alternate}
@@ -41,19 +43,19 @@ ol,ul{list-style:none}
 @keyframes fall{to{transform:translateY(var(--fall,1100px))}}
 @keyframes sway{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
 @keyframes glint{0%,100%{opacity:.4}50%{opacity:1}}
-.fv>*:not(.fv__snow){position:relative}
-.fv__state{display:inline-block;padding:6px 18px;border:1px solid var(--gold);border-radius:40px;color:var(--gold);font-size:16px;font-weight:500;line-height:1.5}
+.fv>*:not(.fv__snow):not(.fv__deco){position:relative}
+.fv__state{display:inline-block;margin-top:12px;padding:6px 18px;border:1px solid rgba(255,255,255,.75);border-radius:40px;color:#fff;font-size:16px;font-weight:500;line-height:1.5}
 .fv__state b,.rail__state b,.close__state b{font-size:1.35em;font-weight:500;margin:0 .1em}
 .fv__h{margin-top:18px;font-weight:700;line-height:1.25;letter-spacing:.02em}
 .fv__h1{display:block;font-size:30px}
 .fv__h2{display:block;margin-top:4px;font-size:56px;color:#fff;letter-spacing:.04em}
-.fv__h2::after{content:"";display:block;width:120px;height:3px;margin:14px auto 0;background:var(--red)}
+.fv__h2::after{content:"";display:block;width:120px;height:2px;margin:14px auto 0;background:#ffe9b8}
 .fv__lead{margin-top:16px;font-size:17px;font-weight:500}
 .fv__phone{margin-top:26px}
-.fv__note{margin-top:10px;font-size:14px;color:rgba(255,255,255,.7)}
-.fv__sg{margin-top:18px;font-size:14px;letter-spacing:.2em;color:var(--gold)}
+.fv__note{margin-top:10px;font-size:14px;color:rgba(255,255,255,.85)}
+.fv__sg{margin-top:18px;font-size:14px;letter-spacing:.2em;color:#ffe9b8}
 
-.phone{width:280px;height:468px;margin:0 auto;border:8px solid #0a1d16;border-radius:34px;background:var(--paper);overflow:hidden;color:var(--ink);text-align:left}
+.phone{width:280px;height:468px;margin:0 auto;border:8px solid #2b0b0e;border-radius:34px;background:var(--paper);overflow:hidden;color:var(--ink);text-align:left}
 .phone__head{display:flex;justify-content:space-between;align-items:baseline;padding:12px 16px 9px;border-bottom:1px solid var(--line);font-size:15px;font-weight:500}
 .phone__head time{font-size:14px;color:var(--red);font-weight:500}
 .phone__chat{display:flex;flex-direction:column;gap:9px;height:calc(100% - 46px);padding:12px 10px;background:#f3ece0}
@@ -188,6 +190,8 @@ ol,ul{list-style:none}
 
 /* ---------- スマホ ---------- */
 @media (max-width:480px){
+  .fv{padding-top:150px}
+  .fv__deco{width:700px;margin-left:-350px}
   .fv__h1{font-size:25px}
   .fv__h2{font-size:46px}
   .sec{padding:52px 20px}
