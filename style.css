@@ -100,6 +100,18 @@ ol,ul{list-style:none}
 /* ---------- 商品 ---------- */
 .gifts+.gifts{border-top:1px solid var(--line)}
 .popular{background:var(--paper)}
+.jill{background:#f8eeef;border-top:1px solid var(--line)}
+.jill .pre{color:#b5546a}
+.jill__photos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.jill__photos img{width:100%;aspect-ratio:1;object-fit:cover}
+.jill__pick{margin-top:24px;font-size:16px;font-weight:700}
+.jill__list{margin-top:10px;border-top:1px solid #e3c9cf}
+.jill__list li{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:10px;padding:12px 4px;border-bottom:1px solid #e3c9cf}
+.jill__course{font-size:16px;font-weight:500;text-align:left}
+.jill__course b{font-size:24px;font-weight:500;margin-right:4px;color:#b5546a}
+.jill__price{font-size:16px;font-weight:500;text-align:right}
+.jill__price b{font-size:30px;font-weight:500;margin-right:2px}
+.jill__btn{padding:9px 18px;border-radius:40px;background:var(--red);color:#fff;font-size:15px;font-weight:500;text-decoration:none;white-space:nowrap}
 .punct{font-feature-settings:"halt"}
 .gifts__grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 14px;margin-top:28px}
 .gift{display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}
@@ -221,4 +233,11 @@ ol,ul{list-style:none}
   .blue .fv__deco{width:auto;margin:0 -20px}
   .blue .fv>p.fv__state{position:relative;top:auto;left:auto;display:inline-block;margin-top:18px;padding:6px 18px;border-width:1px;font-size:16px;background:none}
   .blue .fv__h{margin-top:14px}
+}
+.jill__price{white-space:nowrap}
+@media (max-width:480px){
+  .jill__list li{grid-template-columns:auto 1fr auto;gap:8px;padding:12px 0}
+  .jill__course b{font-size:22px}
+  .jill__price b{font-size:26px}
+  .jill__btn{padding:9px 14px}
 }
