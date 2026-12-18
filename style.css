@@ -208,15 +208,17 @@ ol,ul{list-style:none}
 }
 @media (prefers-reduced-motion:reduce){.flake{display:none}.msg,.msg-gift{animation:none}}
 
-/* ---------- 青版(index-blue.html) Merry Christmasの写真を見せる ---------- */
-.blue .fv{padding:28px 20px 44px;background:#12293a}
-.blue .fv__deco{position:relative;top:auto;left:auto;width:min(100%,440px);margin:0 auto 6px}
-.blue .fv__deco img{display:block;width:100%;aspect-ratio:1200/880;object-fit:cover;object-position:50% 30%;
-  -webkit-mask-image:radial-gradient(ellipse 62% 60% at 50% 46%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 62% 60% at 50% 46%,#000 60%,transparent 100%)}
-.blue .fv__state{margin-top:0}
+/* ---------- 青版(index-blue.html) Merry Christmasの写真を全幅で見せる ---------- */
+.blue .fv{padding:0 20px 44px;background:#12293a}
+.blue .fv__deco{position:relative;top:auto;left:auto;width:auto;margin:0 -20px}
+.blue .fv__deco img{display:block;width:100%;height:auto;aspect-ratio:1200/638;-webkit-mask-image:none;mask-image:none}
+.blue .fv>p.fv__state{position:absolute;top:26px;left:26px;margin:0;padding:8px 22px;border:3px solid #fff;background:rgba(10,24,34,.55);font-size:18px}
+.blue .fv__h{margin-top:22px}
 .blue .fv__h2::after{background:#f2dca8}
 .blue .phone{border-color:#0a1822}
 @media (max-width:480px){
-  .blue .fv{padding-top:16px}
-  .blue .fv__deco{width:100%;margin-bottom:0}
+  .blue .fv{padding-top:0}
+  .blue .fv__deco{width:auto;margin:0 -20px}
+  .blue .fv>p.fv__state{position:relative;top:auto;left:auto;display:inline-block;margin-top:18px;padding:6px 18px;border-width:1px;font-size:16px;background:none}
+  .blue .fv__h{margin-top:14px}
 }
