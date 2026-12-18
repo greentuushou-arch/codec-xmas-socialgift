@@ -9,7 +9,7 @@
   // 掲載商品(価格は2026/12/17時点・税込)
   var GIFTS = {
     gridCatalog: [
-      { id: 'cat-mtg-001', img: 'catalog001/the-gift/cat-mtg-001_s1all.jpg', brand: 'THE GIFT', name: 'MTG プレミアムカタログギフト', desc: 'ReFaやSIXPADから選べるカードタイプ', price: '11,990', from: true, big: true },
+      { id: 'cat-mtg-001', img: 'catalog001/the-gift/cat-mtg-001_s1all.jpg', brand: 'MTGの人気アイテムが選べる', name: 'プレミアムカタログギフト THE GIFT', desc: 'カードタイプ', price: '11,990', from: true, big: true },
       { id: 'cat-dnd-set-001', img: '1216/gift/dnd-set_s1.jpg', crop: true, brand: 'DEAN & DELUCA', name: 'トート付きカタログ', desc: 'トートは3色から', price: '8,690', from: true },
       { id: 'cat-dnd-003', img: 'catalog001/dad/cat-dnd-001_s1.jpg', brand: 'DEAN & DELUCA', name: 'カタログギフト', desc: '世界の食材から選べる', price: '4,180', from: true }
     ],
@@ -53,7 +53,7 @@
     var fig = el('div', 'gift__img' + (g.crop ? ' is-crop' : ''));
     var img = el('img');
     img.src = imgUrl(g, g.big ? 700 : 400);
-    img.alt = g.brand + ' ' + g.name;
+    img.alt = g.name;
     img.loading = 'lazy';
     img.width = 400; img.height = 400;
     fig.appendChild(img);
@@ -178,7 +178,35 @@
     onScroll();
   }
 
+
+  /* ---------- 雪(大小の粒がゆっくり舞い、ときどき金の光) ---------- */
+  function makeSnow() {
+    if (reduceMotion) return;
+    var boxes = document.querySelectorAll('.fv__snow');
+    for (var b = 0; b < boxes.length; b++) {
+      var count = b === 0 ? 60 : 30;
+      boxes[b].style.setProperty('--fall', (boxes[b].offsetHeight + 40) + 'px');
+      for (var i = 0; i < count; i++) {
+        var f = el('i', 'flake');
+        var size = 3 + Math.random() * 6;
+        var gold = Math.random() < 0.18;
+        f.style.left = (Math.random() * 100) + '%';
+        f.style.setProperty('--s', size.toFixed(1) + 'px');
+        f.style.setProperty('--o', (0.35 + Math.random() * 0.5).toFixed(2));
+        f.style.animationDuration = (16 + Math.random() * 12).toFixed(1) + 's';
+        f.style.animationDelay = (-Math.random() * 28).toFixed(1) + 's';
+        var inner = el('b', gold ? 'is-gold' : null);
+        inner.style.animationDuration = (5 + Math.random() * 5).toFixed(1) + 's';
+        inner.style.animationDelay = (-Math.random() * 6).toFixed(1) + 's';
+        if (size > 7) inner.style.filter = 'blur(1.2px)';
+        f.appendChild(inner);
+        boxes[b].appendChild(f);
+      }
+    }
+  }
+
   renderGifts();
+  makeSnow();
   startTalk();
   updateState();
   setInterval(updateState, 30000);
